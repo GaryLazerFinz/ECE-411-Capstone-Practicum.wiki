@@ -1,9 +1,13 @@
 Welcome to the ECE-411-Capstone-Practicum wiki!  
-Home Page:   
- Team Number  
+Group 8  
+"Ryan Bornhorst" bornhor2@pdx.edu   
+"Mitch Pyle" mpyle@pdx.edu  
+"Ting Wang" ting3@pdx.edu  
+"Xiaoqiao Mu" muxiaoq@pdx.edu  
+
+Needed Still:  
  Name of Project  
  Brief description of project  
- Names and possibly contact emails of members  
  Links to subpages    
 ***
 
