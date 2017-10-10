@@ -1,3 +1,10 @@
+The first iteration of the project. We used recommended setups for the parts we had alreafy.The sensor may be a simple voltage divider that the ADC pin of the PICAXE will read. We haven't found a sensor so i will use an a potentiometer in its place. Here it is represented by the 1k resistor.  
+ 
+![Sensor Schematic](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/TempSensor)  
+
+The motor was driven with a TIP 125 PNP transistor and a 2N2222 NPN. I used 1k ohm and 100 ohm resistors to limit the current. Later the 100 ohm resistor was bypassed to make it actually work.  The 2N2222 might not even be necessary with 5 volts. This setup also requires the PICAXE pin to be off to turn the fan on. A diode disipates  the residual EMF from the motor,  protecting the PICAXE chip.  
+![Motor Circuit](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/Motor%20Circuit)  
+
 Top Picture  
 ![Top](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/20171009_090659.jpg)  
 
