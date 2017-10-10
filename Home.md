@@ -1,4 +1,5 @@
-# Welcome to the ECE-411-Capstone-Practicum wiki!  
+# Portland State University  
+# ECE411 Capstone Practicum Wiki
 ## Group 8  
 "Ryan Bornhorst" bornhor2@pdx.edu   
 "Xiaoqiao Mu" muxiaoq@pdx.edu  
