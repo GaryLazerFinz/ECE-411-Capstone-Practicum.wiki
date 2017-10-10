@@ -6,11 +6,5 @@
 "Ting Wang" ting3@pdx.edu  
 
 
-### Needed Still:  
- Name of Project  
- Brief description of project  
-   
-***
-
-
-Post your ideas and comments anywhere you would like.
+# A Simple Temperature Controlled Fan
+We will design a simple fan that can be prorammed. It will take the current temperature into consideration and adjust its airflow accordingly.
