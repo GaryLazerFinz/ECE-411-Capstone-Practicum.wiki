@@ -1,5 +1,5 @@
-Weekly  Progress  Reports
-Ryan Bornhorst
-Xiaoqiao Mu
-Mitch Pyle
-Ting Wang
+Weekly  Progress  Reports  
+Ryan Bornhorst  
+Xiaoqiao Mu  
+Mitch Pyle  
+Ting Wang  
