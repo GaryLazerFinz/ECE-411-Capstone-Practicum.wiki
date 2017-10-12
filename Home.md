@@ -8,6 +8,5 @@
 
 
 # A Simple Temperature Controlled Fan
-We will design a simple fan that can be prorammed. It will take the current temperature into consideration and adjust its airflow accordingly.
+We will design a simple fan that can be programmed. It will take the current temperature into consideration and adjust its airflow accordingly.
 
-edit
