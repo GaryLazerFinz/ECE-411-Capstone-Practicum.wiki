@@ -1,1 +1,14 @@
-Week 1
+Week 1 (Sep 28)
+- recruited a group
+- set up the github wiki
+- online reasearch
+
+Week 2 (Oct 5)
+- looked for parts i already had
+- online research
+- learn github and updated wiki
+- Created a protoype
+- tested the prototype  
+- Team meeting
+
+Week 3 (Oct 12)
