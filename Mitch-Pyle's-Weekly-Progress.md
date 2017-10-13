@@ -12,3 +12,5 @@ Week 2 (Oct 5)
 - Team meeting
 
 Week 3 (Oct 12)
+- research attiny mcu's
+- learn the avr dragon
