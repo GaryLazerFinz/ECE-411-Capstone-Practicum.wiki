@@ -1,10 +1,18 @@
 # Environmental  
+Energy  
+Health & Safety  
+Social & Cultural  
+Politcal (Governmental, Union) 
+Economic
+
 # Maintainability  
-– No user-serviceable parts, no	regular	maintenance aside from battery  
+No user-serviceable parts, no	regular	maintenance aside from battery  
+Reliability  
+
 # Manufacturability  	
-– Easily manufactured,	off-the-shelf	components   
-– Ra5onale: Cost  	
-– more	manufacturing	op5ons,	lower	costs  
+Easily manufactured,off-the-shelf components   
+Cost to Manufacture  	
+more	manufacturing	op5ons, lower costs  
 ● Have one or more sensors (inputs)  
 ● Have one or more actuators (outputs)  
 ● Have one or more processing modules which control actuators based on sensors.  
@@ -12,31 +20,24 @@
 ● Use 25% or more surface mount components that can be hand soldered  
 
 # Usability  	
-– Literally plug & play	(no on-site customiza5on, programming, etc)  
-– Web site usable without documenta5on and no training  	
-• For most common func5ons  
-# Documentation  	
-– Device installation: single sheet  
-– Web site user documenta5on: on-line	via web-site  	
-– Maintainer’s	documenta5on!  
-
-###  Possible Additions:  
+Literally plug & play	(no on-site customiza5on, programming, etc)  
+Web site usable without documenta5on and no training  	
+For most common func5ons  
 Functionality  
-Performance  
-Economic  
-Cost to Manufacture  
-Cost of	Ownership  
-Energy  
-Health & Safety  
-Legal  
-Environmental  
-Maintainability  
-Manufacturability  
+Performance      
 Opera5onal (Physical Environment)  
-Reliability & Availability  
-Social & Cultural  
-Politcal (Governmental, Union)  
-Usability  
-Documentation  
+Availability  
+Cost of	Ownership  
+
+# Documentation  	
+Device installation: single sheet  
+Web site user documenta5on: on-line	via web-site  	
+Maintainer’s	documenta5on!  
+
+###  Possible Additions:      
+ 
+Legal  
+  
+
 
 
