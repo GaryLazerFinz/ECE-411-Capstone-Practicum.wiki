@@ -24,8 +24,8 @@ more	manufacturing	op5ons, lower costs
 ● Use 25% or more surface mount components that can be hand soldered  
 
 # Usability  	
-Literally plug & play	(no on-site customiza5on, programming, etc)  
-Web site usable without documenta5on and no training  	
+The fan should include a simple off and on switch. Once on the fan will wait until minimum tolarable temperature  is reached, once this temperature is syrpassed, the fan will adjust the airflow until it reaches its maximum output. There will be no need for the user to program the device. Possibly the MCU will be programmed before being mounted. Although, it may be easier to include a way to progran the chip onboard the pcb. The use of tge fan should take little explanation in order to reach the largest amount of users.
+
 For most common func5ons  
 Functionality  
 Performance      
@@ -34,9 +34,7 @@ Availability
 Cost of	Ownership  
 
 # Documentation  	
-Device installation: single sheet  
-Web site user documenta5on: on-line	via web-site  	
-Maintainer’s	documenta5on!  
+A website would be the easist way to provide documentation. The site could also offer upgrades and replacement parts. The cost of printing a leaflet seems unfeasible and wasteful. Packaging should be kept minimal. Perhaps a recyclable cardboard box for shipping with brief instructions and pictures of whats included printed on the outside. Maybe just a single pdf could be stored on a server with other products. Anyone with computer access could download a datasheet if they were inclined.
 
 ###  Possible Additions:      
  
