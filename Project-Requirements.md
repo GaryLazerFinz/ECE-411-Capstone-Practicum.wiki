@@ -27,7 +27,7 @@ The fan should include a simple off and on switch. Once on the fan will wait unt
 A website would be the easist way to provide documentation. The site could also offer upgrades and replacement parts. The cost of printing a leaflet seems unfeasible and wasteful. Packaging should be kept minimal. Perhaps a recyclable cardboard box for shipping with brief instructions and pictures of whats included printed on the outside. Maybe just a single pdf could be stored on a server with other products. Anyone with computer access could download a datasheet if they were inclined.
 
 ###  Possible Additions:      
- Please add lots. 
+ Please add lots.   
 Legal  
   
 
