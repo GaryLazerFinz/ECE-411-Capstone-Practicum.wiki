@@ -26,9 +26,11 @@ The fan should include a simple off and on the switch. Once on the fan will wait
 # Documentation  	
 A website would be the easiest way to provide documentation. The site could also offer upgrades and replacement parts. The cost of printing a leaflet seems unfeasible and wasteful. Packaging should be kept minimal. Perhaps a recyclable cardboard box for shipping with brief instructions and pictures of whats included printed on the outside. Maybe just a single pdf could be stored on a server with other products. Anyone with computer access could download a datasheet if they were inclined.
 
-###  Possible Additions:      
- Please add lots.   
-Legal  
+# Operational
+The fan and sensor board would need to be small enough to fit inside whatever it is going to be used to cool down.  If it was a computer/hardware fan it should probably be mountable so that it could be placed in multiple configurations within the PC shell.  6-8in by 6-8in should be small/large enough to fit inside most desktop PCs and laptops as well. The size of the fan blades will determine the size of the motor needed. The housing for a laptop may need to be thinner than the desktop version.  Once installed the temperature sensor should constantly monitor the environment and change the speed of the fan accordingly.
+
+# Energy
+The fan could be battery powered to make it portable.  This would shorten its operating lifetime to 3-4 hours of constantly running before it would need fresh batteries.  If the fan were not treated as an isolated component and were housed in some form of hardware then it could run off of the hardware's power supply.  This would lengthen the lifetime of the product to depend on something malfunctioning such as the motor burning out, which could be thousands of hours of operation.
   
 
 
