@@ -9,3 +9,10 @@ Week2
 Week3
 * -Group meeting discussing other modifications we would make to the project
 * -Downloaded EagleCad, trying to learn how to create a simple schematic
+
+Week4
+* -Started soldering some of the components together for a test circuit
+
+Week5
+* -Group meeting about getting components and deciding what controller to use to program the chip
+* -Get dev environment up for programming chip
