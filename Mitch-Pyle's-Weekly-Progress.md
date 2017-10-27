@@ -17,3 +17,4 @@ Week 3 (Oct 12)
 - learn kicad  ![Ohyeah](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/practice.jpg)
 Week 4 (Oct 19)
 - Programmed an ATtiny85 Trinket using the arduino IDE 
+- Made a tiny temperature sensing board with smd sensor and resistors
