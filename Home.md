@@ -16,5 +16,5 @@ Alternate Eagle Schematic
 ![Alt Temp Fan Schematic](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/temp_fan_schem.JPG)
 
 Project Schedule
-(https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/Proj_sched_part1.JPG)
-(https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/Proj_sched_part2.JPG)
+![Schedule Part 1](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/Proj_sched_part1.JPG)
+![Schedule Part 1](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/Proj_sched_part2.JPG)
