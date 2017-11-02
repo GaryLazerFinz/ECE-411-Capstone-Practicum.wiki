@@ -14,5 +14,3 @@ Possible schematic for the fan.
 
 Alternate Eagle Schematic
 ![Alt Temp Fan Schematic](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/temp_fan_schem.JPG)
-
-![Gr8 Project Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/ECE411_Group8_Sche.mpp)
