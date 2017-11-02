@@ -47,6 +47,7 @@ Unambiguous:Single unambiguous meaning with short, clear statements
 Traceable:Must be traceable back to marketing requirements or "milieu"  
 Realistic:Must be techincally feasible  
 
+![Project Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/try.pdf)  
 
 Weekly  Progress  Reports  
 [Ryan Bornhorst](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/wiki/Ryan-Bornhorst-'s-Weekly-Progress)  
