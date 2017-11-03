@@ -17,4 +17,8 @@
 - learn kicad  ![Ohyeah](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/practice.jpg)
 ## Week 4 (Oct 19)
 - Programmed an ATtiny85 Trinket using the arduino IDE 
-- Made a tiny temperature sensing board with smd sensor and resistors
+- Made a tiny temperature sensing board with smd sensor and resistors  
+## Week 5 (Nov 2)
+ - Organized Wiki  
+ - Designed a second prototype  
+ - Researched PCBGoGo 
