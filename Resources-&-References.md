@@ -16,7 +16,8 @@ The AVR Dragon
 https://www.google.com/url?sa=t&source=web&rct=j&url=http://www.farnell.com/datasheets/1668628.pdf&ved=0ahUKEwj-hceL8e3WAhVns1QKHZfYBRUQFgiCATAO&usg=AOvVaw0suoj8O41aNenCrpOUQIYs  
 
 Duracell Batteries  
-[https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/QU1500_US_UL1%20(1).pdf](Battery Datasheet)  
+[https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/QU1500_US_UL1%20(1).pdf]  
+(Battery Datasheet)  
 
 
 
