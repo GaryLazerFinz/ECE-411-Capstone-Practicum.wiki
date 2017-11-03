@@ -14,7 +14,7 @@ Week 2 (Oct 5)
 Week 3 (Oct 12)
 - research attiny mcu's
 - learn the avr dragon
-- learn kicad  ![Ohyeah](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/practice.jpg)
+- learn kicad  ![Ohyeah](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/practice.jpg)
 Week 4 (Oct 19)
 - Programmed an ATtiny85 Trinket using the arduino IDE 
 - Made a tiny temperature sensing board with smd sensor and resistors
