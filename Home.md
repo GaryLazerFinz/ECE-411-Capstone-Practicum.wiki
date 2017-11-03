@@ -13,6 +13,9 @@ We will design a simple fan that can be programmed. It will take the current tem
 Possible schematic for the fan.  
 
 Alternate Eagle Schematic
-![Alt Temp Fan Schematic](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/temp_fan_schem.JPG)
+![Alt Temp Fan Schematic](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/temp_fan_schem.JPG)  
+
+## Project Schedule  
+
 
 ![Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Schedule.jpg)
