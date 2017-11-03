@@ -1,4 +1,4 @@
-![Project Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/Schedule.jpg)
+![Project Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Schedule.jpg)
 
 
 Weekly  Progress  Reports  
