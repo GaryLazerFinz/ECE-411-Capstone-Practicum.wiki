@@ -27,3 +27,15 @@ Alternate Eagle Schematic
 ![Level1](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Level1.png)  
 ### Power Supply  
 ![Power Supply](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/PowerSupply.png)  
+### Temperature Sensor  
+![Temp Sensor](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/TempSensor.png)  
+### Motor Control  
+![Motor Control](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MotorControl.png)  
+### Fan  
+![Fan](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Fan.png)
+### MCU 
+![MCU](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MCU.png)  
+### MCU Program  
+![Program](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MCUProgram.png)  
+
+
