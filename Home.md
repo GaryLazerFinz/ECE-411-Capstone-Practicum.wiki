@@ -21,3 +21,9 @@ Alternate Eagle Schematic
 ![Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Schedule.jpg)  
 
 ## Detailed Design
+### Level 0  
+![Level0](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Level0.png)  
+### Level 1  
+![Level1](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Level1.png)  
+### Power Supply  
+![Power Supply](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/PowerSupply.png)  
