@@ -18,4 +18,6 @@ Alternate Eagle Schematic
 ## Project Schedule  
 
 
-![Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Schedule.jpg)
+![Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Schedule.jpg)  
+
+## Detailed Design
