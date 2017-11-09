@@ -59,3 +59,8 @@ Alternate Eagle Schematic
 ![Bottom](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/copperbottom.JPG)  
 ![3D View](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/3D.JPG)  
 
+ ## Bill of Materials  (so far)  
+ ![Bom](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/BOM.PNG)  
+
+
+
