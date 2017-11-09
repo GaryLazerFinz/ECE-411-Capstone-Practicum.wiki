@@ -16,3 +16,8 @@ Week4
 Week5
 * -Group meeting about getting components and deciding what controller to use to program the chip
 * -Get dev environment up for programming chip
+
+Week6
+* -Worked on detailed design.  Building prototype design w through hole parts.
+
+Week7
