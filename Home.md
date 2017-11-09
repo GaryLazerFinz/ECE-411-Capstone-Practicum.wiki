@@ -38,4 +38,9 @@ Alternate Eagle Schematic
 ### MCU Program  
 ![Program](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MCUProgram.png)  
 
+## Initial Layout  
+![Components](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/components.JPG)  
+![Top](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/coppertop.JPG)  
+![Bottom](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/copperbottom.JPG)  
+![3D View](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/3D.JPG)  
 
