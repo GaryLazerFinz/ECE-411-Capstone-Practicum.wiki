@@ -22,3 +22,4 @@
  - Organized Wiki  
  - Designed a second prototype  
  - Researched PCBGoGo 
+ - Created a second Prototype with smd parts
