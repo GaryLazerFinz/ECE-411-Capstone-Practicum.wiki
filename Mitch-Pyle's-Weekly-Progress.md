@@ -23,3 +23,10 @@
  - Designed a second prototype  
  - Researched PCBGoGo 
  - Created a second Prototype with smd parts
+## Week 5 (Nov 9)
+ - Designed a second prototye
+ - Ordered a pcb from Basic PCB
+ - Ordered and tested temperature sensors
+ - Made changes to PCB for TempFan2.0
+ - Wrote a preliminary code and programmed a blank chip
+
