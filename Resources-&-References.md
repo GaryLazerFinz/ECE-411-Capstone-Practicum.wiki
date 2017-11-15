@@ -16,7 +16,10 @@ The AVR Dragon
 https://www.google.com/url?sa=t&source=web&rct=j&url=http://www.farnell.com/datasheets/1668628.pdf&ved=0ahUKEwj-hceL8e3WAhVns1QKHZfYBRUQFgiCATAO&usg=AOvVaw0suoj8O41aNenCrpOUQIYs  
 
 Duracell Batteries  
-[Datasheet for AA ](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/QU1500_US_UL1%20(1).pdf)
+[Datasheet for AA ](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/QU1500_US_UL1%20(1).pdf)  
+Programming the ATTiny85 with an Arduino as ISP  
+[Arduino as ISP](https://create.arduino.cc/projecthub/arjun/programming-attiny85-with-arduino-uno-afb829)  
+
 
 
 
