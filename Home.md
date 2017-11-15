@@ -9,7 +9,7 @@
 
 # A Simple Temperature Controlled Fan
 We will design a simple fan that can be programmed. It will take the current temperature into consideration and adjust its airflow accordingly.  
-![Fan Schematic](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/TempFan2.JPG)  
+![Fan Schematic](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/TempFansch.JPG)  
 Possible schematic for the fan.  
 
 Alternate Eagle Schematic
@@ -54,8 +54,8 @@ Alternate Eagle Schematic
 
 
 ## Initial Layout   
-![Top](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/CopperTop2.JPG)  
-![Bottom](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/CopperBottom2.JPG)  
+![Top](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/CopperTop3.JPG)  
+![Bottom](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/CopperBottom3.JPG)  
  
 
  ## Bill of Materials  (so far)  
