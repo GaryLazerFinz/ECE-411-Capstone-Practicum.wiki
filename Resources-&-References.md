@@ -17,6 +17,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=http://www.farnell.com/data
 
 Duracell Batteries  
 [Datasheet for AA ](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/QU1500_US_UL1%20(1).pdf)  
+
 Programming the ATTiny85 with an Arduino as ISP  
 [Arduino as ISP](https://create.arduino.cc/projecthub/arjun/programming-attiny85-with-arduino-uno-afb829)  
 
