@@ -53,11 +53,10 @@ Alternate Eagle Schematic
 ![Program Table](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table7.PNG)  
 
 
-## Initial Layout  
-![Components](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/components.JPG)  
-![Top](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/coppertop.JPG)  
-![Bottom](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/copperbottom.JPG)  
-![3D View](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/3D.JPG)  
+## Initial Layout   
+![Top](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/CopperTop2.JPG)  
+![Bottom](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/master/CopperBottom2.JPG)  
+ 
 
  ## Bill of Materials  (so far)  
  ![Bom](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/BOM.PNG)  
