@@ -28,5 +28,9 @@
  - Ordered a pcb from Basic PCB
  - Ordered and tested temperature sensors
  - Made changes to PCB for TempFan2.0
- - Wrote a preliminary code and programmed a blank chip
+ - Wrote a preliminary code and programmed a blank chip  
 
+## Week 6 (Nov 16)
+ - Ordered Final Boards
+ - Made Prototype 3
+ - Programmed Prototype 3
