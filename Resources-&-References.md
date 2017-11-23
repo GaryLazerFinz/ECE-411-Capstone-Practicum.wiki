@@ -24,6 +24,10 @@ Programming the ATTiny85 with an Arduino as ISP
 Arduino Refrence  
 [Refrence](https://www.arduino.cc/reference/en/)  
 
+Tiny85 Programming  
+[PWM](https://www.marcelpost.com/wiki/index.php/ATtiny85_PWM)  
+[ADC](https://www.marcelpost.com/wiki/index.php/ATtiny85_ADC)
+
 
 
 
