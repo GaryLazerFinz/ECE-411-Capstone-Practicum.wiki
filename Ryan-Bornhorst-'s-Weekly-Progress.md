@@ -21,3 +21,8 @@ Week6
 * -Worked on detailed design.  Building prototype design w through hole parts.
 
 Week7
+* -Created a preliminary schematic for our design in EagleCad
+
+Week8
+* -Ordered final parts for the BOM for the final design spec
+* -Board layout was submitted to OshPark
