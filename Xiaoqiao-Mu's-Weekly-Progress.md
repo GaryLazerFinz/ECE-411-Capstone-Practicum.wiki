@@ -16,3 +16,12 @@
 ## Week6(Oct 23- Oct 29)
 * Programming---haven't been finished because of two midterms
 ## Week7(Oct 30- Nov 5)
+* Programming--try Arduino Trinket--fail
+## Week8(Nov 6--Nov 12)
+* Programming--Arduino UNO
+## Week9(Nov 13--Nov 19)
+*Soldering the board. Learn AVR.
+## Week10(Nov 20--Nov 26)
+*Test
+## Week11(Nov 27--Dec 3)
+*PPT
