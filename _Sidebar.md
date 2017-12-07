@@ -4,4 +4,5 @@
 ## [Project Requirements](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/wiki/Project-Requirements)  
 ## [Project Schedule](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/wiki/Project-Schedule)
 ## [Test Plan](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pdfs/Test%20Plan.pdf)
+## [Tests](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/wiki/Tests)
 ## [Resources & References](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/wiki/Resources-&-References)
