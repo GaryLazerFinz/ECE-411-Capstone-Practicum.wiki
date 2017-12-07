@@ -23,7 +23,7 @@ Alternate Eagle Schematic
 ## Detailed Design
 ### Level 0  
 ![Level0](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Level0.png)  
-![Level 0 table](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table1.PNG)  
+![Level 0 table](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/commit/02650e1942bf4f4db83efbe3bc9cb448d1dec257)  
 
 ### Level 1  
 ![Level1](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Level1.png)  
