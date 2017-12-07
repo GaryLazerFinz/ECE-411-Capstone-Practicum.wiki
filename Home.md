@@ -25,19 +25,16 @@ Alternate Eagle Schematic
 ![Level0](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Fanlvl0.JPG)  
 
 ### Level 1  
-![Level1](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Level1.png)  
+![Level1](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Fanlvl1.JPG)  
 
 ### Power Supply  
-![Power Supply](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/PowerSupply.png)  
-![Power supply table](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table2.PNG)  
+![Power Supply](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/PowerSupplyLvl1.JPG)  
 
 ### Temperature Sensor  
-![Temp Sensor](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/TempSensor.png)  
-![Temp sensor](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table3.PNG)  
+![Temp Sensor](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/TempSensorLvl1.JPG)  
 
 ### Motor Control  
-![Motor Control](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MotorControl.png)  
-![Motor Control](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table4.PNG)  
+![Motor Control](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MotorControlLvl1.JPG)  
 
 ### Fan  
 ![Fan](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Fan.png)  
