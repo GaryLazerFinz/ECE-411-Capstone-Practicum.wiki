@@ -21,24 +21,23 @@
  - Designed a second prototype  
  - Researched PCBGoGo 
  - Created a second Prototype with smd parts
-## Week 5 (Nov 9)
+## Week 6
  - Designed a second prototye
  - Ordered a pcb from Basic PCB
  - Ordered and tested temperature sensors
  - Made changes to PCB for TempFan2.0
  - Wrote a preliminary code and programmed a blank chip  
-## Week 6 
+## Week 7 
  - Ordered Final Boards
  - Made Prototype 3
  - Programmed Prototype 3
-## Week 7 
+## Week 8 
 - Created a preliminary schematic for our design in EagleCad
-## Week 8
+## Week 9
 - Ordered final parts for the BOM for the final design spec
 - Board layout was submitted to OshPark
-## Week 9
+## Week 10
 - Worked on software design over Thanksgiving break
 - Project board running using a small motor
-## Week 10
 - Project working with actual fan attached
 - Working on presentation
