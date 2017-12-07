@@ -37,8 +37,7 @@ Alternate Eagle Schematic
 ![Motor Control](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MotorControlLvl1.JPG)  
 
 ### Fan  
-![Fan](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Fan.png)  
-![Fan table](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table5.PNG)  
+![Fan](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/FanMotorLvl1.JPG)  
 
 ### MCU 
 ![MCU](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MCULvl1.JPG)  
