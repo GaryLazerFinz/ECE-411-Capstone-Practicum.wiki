@@ -26,3 +26,11 @@ Week7
 Week8
 * -Ordered final parts for the BOM for the final design spec
 * -Board layout was submitted to OshPark
+
+Week9
+* -Worked on software design over Thanksgiving break
+* -Project board running using a small motor
+
+Week10
+* -Project working with actual fan attached
+* -Working on presentation
