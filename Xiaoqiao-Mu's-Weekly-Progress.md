@@ -20,9 +20,9 @@
 ## Week8(Nov 13--Nov 19)
 * Programming--Arduino UNO
 ## Week9(Nov 20--Nov 26)
-*Soldering the board. 
-*Learn AVR.
-*Test
+* Soldering the board. 
+* Learn AVR.
+* Test
 ## Week10(Nov 27--Dec 3)
-*Do the Present
+* Do the Present
 
