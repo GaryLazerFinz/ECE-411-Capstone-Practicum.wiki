@@ -41,13 +41,10 @@ Alternate Eagle Schematic
 ![Fan table](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table5.PNG)  
 
 ### MCU 
-![MCU](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MCU.png)  
-![MCU table](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table6.PNG)  
+![MCU](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MCULvl1.JPG)  
 
 ### MCU Program  
-![Program](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MCUProgram.png)  
-![Program Table](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/Table7.PNG)  
-
+![Program](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/MCUProgram.JPG)  
 
 ## Initial Layout   
 ![Top](https://github.com/GaryLazerFinz/ECE-411-Capstone-Practicum/blob/Pictures/CopperTop.JPG)  
