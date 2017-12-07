@@ -19,3 +19,11 @@
 * continuing programming
 # week7(Nov 6-Nov 10)  
 * Programming--can't find suitable driving file for the Arduino Trinket. We gave up the burntool.
+# week8(Nov 13-Nov 17)
+* Programming--find a burntool--Arduino UNO. Research and programme
+# Week9(Nov 20-Nov 26)
+* Get the board
+* Soldering the board
+* Test following the test plan.
+# Week10(Nov 27-Dec 3)
+* prepare for presentation
